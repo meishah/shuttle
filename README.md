@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="app-icon-dark.png" alt="Shuttle app icon" width="120" />
+</p>
+
+
 # Shuttle
 
 A lightweight Android VPN client for OpenVPN, WireGuard and AmneziaWG.
@@ -36,6 +41,18 @@ Download APKs from [GitHub Releases](https://github.com/meishah/shuttle/releases
 
 <p align="center">
   <sub>Connected</sub> &nbsp;&nbsp;&nbsp; <sub>Disconnected</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub>
+</p>
+
+### Onyx
+
+<p align="center">
+  <img src="Screenshots/onyx-home.jpg" alt="Onyx home screen" width="31%" />
+  <img src="Screenshots/onyx-settings.jpg" alt="Onyx settings screen" width="31%" />
+  <img src="Screenshots/onyx-about.jpg" alt="Onyx about screen" width="31%"  />
+</p>
+
+<p align="center">
+  <sub>Home</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub> &nbsp;&nbsp;&nbsp; <sub>About</sub>
 </p>
 
 ## Usage
