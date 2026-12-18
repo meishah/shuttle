@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/meishah/shuttle/main/shuttle-icon-rounded-name.png?v=final2" alt="Shuttle app icon" width="160" />
+  <img src="https://raw.githubusercontent.com/meishah/shuttle/main/a-shuttle-icon.png?v=final2" alt="Shuttle app icon" width="160" />
 </p>
 
 
