@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="shuttle-icon-rounded-name.png" alt="Shuttle app icon" width="160" />
+  <img src="shuttle-icon-rounded-name.png?v=6e38419" alt="Shuttle app icon" width="160" />
 </p>
 
 
