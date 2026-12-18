@@ -34,13 +34,13 @@ Download APKs from [GitHub Releases](https://github.com/meishah/shuttle/releases
 ## Screenshots
 
 <p align="center">
-  <img src="Screenshots/Screenshot_20261123_171556_Shuttle.jpg" alt="Shuttle home screen while connected" width="31%" />
-  <img src="Screenshots/Screenshot_20261123_171617_Shuttle.jpg" alt="Shuttle home screen while disconnected" width="31%" />
-  <img src="Screenshots/Screenshot_20261123_171626_Shuttle.jpg" alt="Shuttle settings screen" width="31%" />
+  <img src="Screenshots/shuttle-home.jpg" alt="Shuttle home screen" width="31%" />
+  <img src="Screenshots/shuttle-settings.jpg" alt="Shuttle settings screen" width="31%" />
+  <img src="Screenshots/shuttle-about.jpg" alt="Shuttle about screen" width="31%" />
 </p>
 
 <p align="center">
-  <sub>Connected</sub> &nbsp;&nbsp;&nbsp; <sub>Disconnected</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub>
+  <sub>Home</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub> &nbsp;&nbsp;&nbsp; <sub>About</sub>
 </p>
 
 ### Onyx
