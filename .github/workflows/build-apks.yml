@@ -1,11 +1,11 @@
-name: Build Shuttle APKs
+name: Build ShuttleGate APKs
 
 on:
   workflow_dispatch:
   push:
     paths:
       - ".github/workflows/build-apks.yml"
-      - "shuttle-code-latest.zip"
+      - "shuttlegate-code.zip"
     tags:
       - "*"
 
@@ -22,7 +22,7 @@ jobs:
       - name: Extract uploaded source archive
         run: |
           mkdir source
-          unzip -q shuttle-code-latest.zip -d source
+          unzip -q shuttlegate-code.zip -d source
           test -f source/gradlew
           test -f source/settings.gradle.kts
           chmod +x source/gradlew
