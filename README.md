@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/meishah/shuttle/main/a-shuttle-icon.png?v=final2" alt="Shuttle app icon" width="160" />
+  <img src="https://raw.githubusercontent.com/meishah/shuttlegate/main/a-shuttlegate-icon.png" alt="ShuttleGate app icon" width="160" />
 </p>
 
-
-# Shuttle
+# ShuttleGate
 
 A lightweight Android VPN client for OpenVPN, WireGuard and AmneziaWG.
 
@@ -23,7 +22,7 @@ A lightweight Android VPN client for OpenVPN, WireGuard and AmneziaWG.
 
 ## Download
 
-Download APKs from [GitHub Releases](https://github.com/meishah/shuttle/releases). The project provides three ABI variants:
+Download APKs from [GitHub Releases](https://github.com/meishah/shuttlegate/releases). The project provides three ABI variants:
 
 | Variant | Intended devices |
 |---|---|
@@ -34,13 +33,12 @@ Download APKs from [GitHub Releases](https://github.com/meishah/shuttle/releases
 ## Screenshots
 
 <p align="center">
-  <img src="Screenshots/shuttle-home.jpg" alt="Shuttle home screen" width="31%" />
-  <img src="Screenshots/shuttle-settings.jpg" alt="Shuttle settings screen" width="31%" />
-  <img src="Screenshots/shuttle-about.jpg" alt="Shuttle about screen" width="31%" />
+  <img src="Screenshots/shuttle-home.jpg" alt="ShuttleGate home screen" width="31%" />
+  <img src="Screenshots/shuttle-settings.jpg" alt="ShuttleGate settings screen" width="31%" />
+  <img src="Screenshots/shuttle-about.jpg" alt="ShuttleGate about screen" width="31%" />
 </p>
-
 <p align="center">
-  <sub>Home</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub> &nbsp;&nbsp;&nbsp; <sub>About</sub>
+  <sub>Home</sub>&nbsp;&nbsp;&nbsp;<sub>Settings</sub>&nbsp;&nbsp;&nbsp;<sub>About</sub>
 </p>
 
 ### Onyx
@@ -48,18 +46,17 @@ Download APKs from [GitHub Releases](https://github.com/meishah/shuttle/releases
 <p align="center">
   <img src="Screenshots/onyx-home.jpg" alt="Onyx home screen" width="31%" />
   <img src="Screenshots/onyx-settings.jpg" alt="Onyx settings screen" width="31%" />
-  <img src="Screenshots/onyx-about.jpg" alt="Onyx about screen" width="31%"  />
+  <img src="Screenshots/onyx-about.jpg" alt="Onyx about screen" width="31%" />
 </p>
-
 <p align="center">
-  <sub>Home</sub> &nbsp;&nbsp;&nbsp; <sub>Settings</sub> &nbsp;&nbsp;&nbsp; <sub>About</sub>
+  <sub>Home</sub>&nbsp;&nbsp;&nbsp;<sub>Settings</sub>&nbsp;&nbsp;&nbsp;<sub>About</sub>
 </p>
 
 ## Usage
 
 1. Install the APK and import VPN configurations using **+ → Import** (a single file or ZIP archive).
 2. Use **Ping servers** to check latency, then tap a configuration to connect; tap it again to disconnect.
-3. Tap the **⋮** menu beside a configuration to pin, share, edit, rename, move it to a group, ping it, or delete it.
+3. Tap the **⋮** menu beside a configuration to pin, share, edit, rename, move it to a group, ping it, view its log, or delete it.
 4. Long-press a group chip to reorder, rename or delete the group.
 
 ## Build from source
@@ -72,6 +69,6 @@ Requires JDK 21 and Android SDK Platform 37 (extension level 2).
 
 ## Credits & licensing
 
-Shuttle includes and builds upon open-source projects, including [WG Tunnel](https://github.com/wgtunnel/android) and [ics-openvpn](https://github.com/schwabe/ics-openvpn). Their original copyright notices and license terms must be retained. The repository's root [LICENSE](LICENSE) currently contains the MIT License notice from the upstream Shuttle/WG Tunnel code. The ics-openvpn component is licensed under GPLv3; see its accompanying license notices and the in-app open-source licenses screen for third-party license information.
+ShuttleGate includes and builds upon open-source projects, including [WG Tunnel](https://github.com/wgtunnel/wgtunnel). WG Tunnel is licensed under the Apache License 2.0.
 
-**Important:** The repository currently contains code and dependencies under more than one license. Do not assume that every file in this repository is covered by the root MIT notice; check the relevant component's license before redistributing or modifying it.
+The bundled WireGuard, AmneziaWG, and OpenVPN components retain their respective upstream licenses. See the repository's [LICENSE](LICENSE) file and the upstream Shuttle/WG Tunnel code for the full license texts and attributions.
